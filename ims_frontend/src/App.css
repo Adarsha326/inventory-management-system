@@ -1,0 +1,13 @@
+.custom_card {
+  aspect-ratio: 16/8;
+  background-color: black;
+}
+.prod_card {
+  background-color: #892be2b1 !important;
+}
+.cat_card {
+  background-color: #84e32bd5 !important;
+}
+.low_stock_card {
+  background-color: #e05a35c6 !important;
+}

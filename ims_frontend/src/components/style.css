@@ -1,0 +1,21 @@
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+form input,
+form select {
+  border: none;
+  width: 100%;
+  height: 100%;
+}
+.input_div {
+  border: 1px solid black;
+  width: 100%;
+  margin-right: 10px;
+}
+
+th {
+  color: blueviolet !important;
+  font-size: 1.2em;
+}
